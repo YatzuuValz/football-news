@@ -30,7 +30,7 @@ SECRET_KEY = 'django-insecure-h71g875#no!+yjl=08%(v&2%cdp@)125a83zn=c-7_+dpk+4@s
 PRODUCTION = os.getenv('PRODUCTION', 'False').lower() == 'true'
 DEBUG = True
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1","yahya-muhandar-footballnews.pbp.cs.ui.ac.id"]
 
 
 # Application definition
